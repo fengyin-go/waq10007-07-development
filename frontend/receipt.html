@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>简报印务交接</title>
+</head>
+<body>
+  <nav><a href="/desk.html">返回现场简报编辑台</a> · <a href="/">返回工作台</a></nav>
+  <main>
+    <h1>简报印务交接</h1>
+    <label>刊次 <select id="edition"><option value="">请选择刊次</option></select></label>
+    <p id="receipt-status" role="status"></p>
+    <article id="receipt-preview" aria-label="印务公示正文"></article>
+    <button id="receive" type="button" disabled>签领纸样</button>
+  </main>
+  <script type="module" src="./receipt.js"></script>
+</body>
+</html>
